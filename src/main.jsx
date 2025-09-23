@@ -8,11 +8,14 @@ import {
     Route, RouterProvider
 } from 'react-router-dom'
 import Layout from './Layout'
-import About from './components/About/About.jsx'
-import Home from './components/Home/Home.jsx'
-import Contact from './components/Contact/Contact.jsx'
-import User from './components/User/User.jsx'
-import Github, { githubInfoLoder } from './components/Github/Github.jsx'
+import {
+    About,
+    Home,
+    Contact,
+    User,
+    Github,
+    githubInfoLoder
+} from './components/index.js'
 const router = createBrowserRouter(
     createRoutesFromElements(
         <Route path='/' element={<Layout />}>
@@ -28,6 +31,4 @@ createRoot(document.getElementById('root')).render(
     <React.StrictMode>
         <RouterProvider router={router} />
     </React.StrictMode>
-
-
 )
